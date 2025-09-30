@@ -47,6 +47,6 @@ I enjoy building circuits, programming microcontrollers, and integrating hardwar
 ---
 
 ## 🔗 Links
-- 📂 GitHub: [Your GitHub Profile](https://github.com/yourprofile)  
+- 📂 GitHub: [Ashidha123 Github](https://github.com/Ashidha123)  
 - 💼 LinkedIn: [Ashidha Asharaf LinkedIn](https://linkedin.com/in/ashidhaasharaf)  
 - ✉️ Email: ashidhaasharaf@gmail.com  
